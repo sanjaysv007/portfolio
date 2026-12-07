@@ -1,19 +1,41 @@
-SANJAY S V — PORTFOLIO WEBSITE
+👋 Hi, I'm Sanjay!
 
-CONTENTS
-- index.html: website content and page structure
-- styles.css: responsive styling, light/dark themes
-- script.js: mobile menu, theme toggle, scroll progress and contact form
-- assets/sanjay-profile.jpg: profile photograph
+Aspiring Software Developer | Engineering Student | Tech Enthusiast
 
-HOW TO VIEW
-1. Extract the ZIP file.
-2. Open index.html in a modern browser.
-3. For publishing, upload the complete folder to a static hosting provider such as GitHub Pages, Netlify or Vercel.
+Welcome to my GitHub! 🚀
 
-CONTACT FORM
-The contact form validates the fields and opens the visitor's default email app with a pre-filled message.
-No email address was supplied, so the recipient is left blank. Add your email address to the mailto URL in script.js if you want it pre-addressed.
+I'm an engineering student passionate about technology, innovation, and building things that solve real-world problems. This repository showcases my projects, experiments, technical skills, and continuous learning journey.
 
-PERSONAL DETAILS
-Only the information supplied was included. No projects, programming languages, phone number, email address or social links have been invented.
+🧑‍💻 About Me
+
+- 🎓 Engineering student with a passion for technology.
+- 💻 Exploring programming and software development.
+- 🐍 Learning Python, C, and C++.
+- 🚀 Interested in IoT, AI, and software development.
+- 🏆 Enthusiastic about hackathons, innovation, and problem-solving.
+- 🌱 Constantly learning and building new things.
+
+🛠️ Tech Stack
+
+- Programming: Python, C, C++
+- Tools: Git, GitHub, VS Code, AutoCAD
+- Interests: IoT, Artificial Intelligence, Software Development
+
+🚀 What I'm Working On
+
+- Strengthening my programming fundamentals.
+- Building practical and innovative projects.
+- Exploring emerging technologies.
+- Participating in hackathons and collaborative projects.
+
+🌐 Connect With Me
+
+- Portfolio: "Visit My Portfolio" (YOUR-PORTFOLIO-LINK)
+- GitHub: "@sanjaysv007" (https://github.com/sanjaysv007)
+- LinkedIn: "Sanjay S V" (https://www.linkedin.com/in/sanjay-s-v-971047445/)
+
+---
+
+⭐ Learning continuously. Building consistently. Innovating fearlessly.
+
+Thanks for stopping by!
